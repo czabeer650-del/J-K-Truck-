@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">J&amp;K Highway</string>
+    <string name="game_subtitle">JAMMU &amp; KASHMIR COACH SIMULATOR</string>
+    <string name="btn_start">DRIVE NOW</string>
+    <string name="btn_garage">GARAGE</string>
+    <string name="btn_modes">ROUTES</string>
+    <string name="btn_piggy_bank">PIGGY BANK</string>
+    <string name="btn_free_coins">BONUS</string>
+    <string name="btn_settings">SETTINGS</string>
+    <string name="btn_back">BACK</string>
+    <string name="btn_play">START TRIP</string>
+    <string name="btn_buy">UNLOCK</string>
+    <string name="btn_select">EQUIP</string>
+    <string name="btn_equipped">EQUIPPED</string>
+    <string name="btn_upgrade">UPGRADE</string>
+    <string name="btn_claim">CLAIM</string>
+    <string name="btn_resume">RESUME</string>
+    <string name="btn_retry">DRIVE AGAIN</string>
+    <string name="btn_menu">MAIN MENU</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_coin_bonus">Claim coin bonus</string>
+    <string name="cd_settings">Open settings</string>
+    <string name="cd_prev_bus">Previous bus</string>
+    <string name="cd_next_bus">Next bus</string>
+    <string name="cd_steer_left">Steer left</string>
+    <string name="cd_steer_right">Steer right</string>
+    <string name="cd_accelerate">Accelerate</string>
+    <string name="cd_brake">Brake</string>
+    <string name="cd_horn">Honk air horn</string>
+    <string name="cd_headlights">Toggle headlights</string>
+    <string name="cd_pause">Pause trip</string>
+    <string name="cd_hero_art">Jammu and Kashmir mountain highway coach illustration</string>
+    <string name="cd_garage_bg">Alpine mountain garage bay backdrop</string>
+</resources>

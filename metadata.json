@@ -1,0 +1,6 @@
+{
+  "name": "J&K Highway",
+  "description": "Drive luxury coaches across Jammu & Kashmir's iconic NH44, Banihal Tunnel, Zojila Pass, and Srinagar highways.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
